@@ -1,0 +1,4 @@
+if (name := input("Enter the character name of the main character from -Alice In Wonderland-: ")) == "Alice":
+    print("This is Alice in Wonderland")
+else:
+    print("This is not Alice")

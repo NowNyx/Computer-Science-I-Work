@@ -1,0 +1,10 @@
+name = input("Please enter your name: ")
+print(f"Hello {name}")
+sal = float(input("Please enter your salary: "))
+if sal == 69420:
+    print("Oh we got a funny guy here") 
+print(f"You have ${sal:.2f} for this month. ")
+fname = input("Please enter your first name: ")
+lname = input("Please enter your last name: ")
+print(f"Your first name is: {fname:>15}")
+print(f"Your last name is: {lname:>15}")
